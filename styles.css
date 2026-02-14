@@ -1,0 +1,273 @@
+/* ✅ Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ✅ Body Background */
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8fbff);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ✅ Header */
+header {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0b3d91;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 28px;
+    color: #555;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #0b3d91;
+}
+
+/* ✅ Sections (FIXED SPACING) */
+section {
+    padding: 60px 8%;
+    position: relative;
+}
+
+/* ✅ Subtle Section Separators */
+section:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 8%;
+    width: 84%;
+    height: 1px;
+    background: #e6ebf5;
+}
+
+/* ✅ Hero */
+.hero {
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* ✅ Glass Card Base */
+.task-input,
+.task-card,
+.progress-box,
+.settings-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+/* ✅ Task Input */
+.task-input {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+}
+
+.task-input h2 {
+    margin-bottom: 18px;
+    color: #0b3d91;
+}
+
+.task-input input,
+.task-input select,
+.task-input button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+.task-input input:focus,
+.task-input select:focus {
+    outline: none;
+    border-color: #0b3d91;
+}
+
+.task-input button {
+    background: #0b3d91;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 18px;
+    font-weight: 600;
+}
+
+.task-input button:hover {
+    background: #072a66;
+}
+
+/* ✅ TASKS */
+#tasks,
+#progress,
+#settings {
+    max-width: 1100px;
+    margin: auto;
+}
+
+#tasks h2 {
+    margin-bottom: 35px;
+}
+
+#tasks h3 {
+    margin: 30px 0 18px;
+    color: #0b3d91;
+}
+
+/* ✅ Task Grid */
+.task-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 18px;
+}
+
+/* ✅ Task Card */
+.task-card {
+    padding: 18px;
+    transition: 0.25s;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.task-card h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.task-meta {
+    font-size: 13.5px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+/* ✅ Buttons */
+.task-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.task-actions button {
+    padding: 7px 14px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.complete-btn {
+    background: #52c41a;
+    color: white;
+}
+
+.complete-btn:hover {
+    background: #3da10f;
+}
+
+.delete-btn {
+    background: #ff4d4f;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #d9363e;
+}
+
+/* ✅ PROGRESS */
+#progress {
+    margin-top: 10px;
+}
+
+.progress-box {
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.progress-item {
+    margin-top: 20px;
+}
+
+.progress-item p {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ✅ Progress Bars */
+.progress-bar {
+    height: 12px;
+    background: #edf1ff;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0b3d91, #4c7dff);
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+/* ✅ SETTINGS */
+#settings {
+    margin-top: 5px;
+}
+
+.settings-card {
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.settings-card p {
+    margin-top: 10px;
+    color: #555;
+}
+
+/* ✅ Footer */
+footer {
+    margin-top: 40px;
+    background: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* ✅ Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}

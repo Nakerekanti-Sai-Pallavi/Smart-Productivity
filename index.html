@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Productivity App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ✅ Header -->
+    <header>
+        <div class="logo">Smart Productivity</div>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#tasks">Tasks</a>
+            <a href="#progress">Progress</a>
+            <a href="#settings">Settings</a>
+        </nav>
+    </header>
+
+    <!-- ✅ Dashboard / Hero -->
+    <section id="dashboard" class="hero">
+        <h1>Track it. Finish it.</h1>
+        <p>Manage your daily tasks efficiently and track your progress.</p>
+
+        <div class="task-input">
+            <h2>Add New Task</h2>
+
+            <input type="text" id="taskName" placeholder="Enter task name">
+
+            <select id="taskPriority">
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+            </select>
+
+            <input type="date" id="taskDate">
+
+            <button onclick="addTask()">Add Task</button>
+        </div>
+    </section>
+
+    <!-- ✅ Tasks Section -->
+<section id="tasks">
+    <h2>Your Tasks</h2>
+
+    <h3>Pending Tasks</h3>
+    <div class="task-list" id="pendingTaskList"></div>
+
+    <h3 style="margin-top:40px;">Completed Tasks</h3>
+    <div class="task-list" id="completedTaskList"></div>
+</section>
+
+
+    <!-- ✅ Progress Section -->
+<section id="progress">
+    <h2>Task Progress</h2>
+
+    <div class="progress-box">
+
+        <div class="progress-item">
+            <p id="completedText">Completed: 0/0</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="completedBar"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <p id="pendingText">Pending: 0/0</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="pendingBar"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- ✅ Settings Section -->
+    <section id="settings">
+        <h2>Settings</h2>
+
+        <div class="settings-card">
+            <p>⚙ Future Enhancements:</p>
+            <br>
+            <p>• Dark Mode</p>
+            <p>• Notifications</p>
+            <p>• Cloud Sync</p>
+            <p>• Categories / Tags</p>
+        </div>
+    </section>
+
+    <!-- ✅ Footer -->
+    <footer>
+        <p>Smart Productivity App • Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
